@@ -21,9 +21,8 @@ author: Angela Decker
 
 navbar-links:
   About Me: "aboutme"
-  Portfolio:
-    - Voice demos: "aboutme"
-    - Learn markdown: "aboutme"
+  Voice Demos: "demo"
+  Works: "writing"
  # Author's home: "https://deanattali.com"
 
 ################
