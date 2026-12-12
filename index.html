@@ -1,5 +1,78 @@
 ---
-layout: default
-title: Angela Decker
-subtitle: Writer, Poet, Voice Talent
+layout: page
+title: ""
 ---
+
+<style>
+  .home-section { margin-bottom: 3rem; }
+  .home-row { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+  .home-row > * { flex: 1 1 250px; }
+  .home-row img { max-width: 100%; height: auto; }
+  .home-row audio { width: 100%; }
+  .book-cover { max-width: 220px; }
+</style>
+
+<div class="home-section">
+  <h2>Welcome!</h2>
+  <p>I'm Angela Decker, a voice talent, freelance writer, experienced news producer, and poet.</p>
+</div>
+
+<div class="home-section">
+  <h2>Listen</h2>
+  <div class="home-row">
+    <div>
+      <h4>Workplace Safety</h4>
+      <p>A brief introductory message to a workplace safety audio module.</p>
+      <audio controls preload="metadata">
+        <source src="{{ '/assets/audio/workplace_safety.mp3' | relative_url }}" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+    <div>
+      <h4>Professional Development</h4>
+      <p>This excerpt from a professional development module emphasizes the importance of continuous learning.</p>
+      <audio controls preload="metadata">
+        <source src="{{ '/assets/audio/prof_dev.mp3' | relative_url }}" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </div>
+</div>
+
+<div class="home-section">
+  <h2>Splendid Catastrophe</h2>
+  <div class="home-row">
+    <div style="flex: 0 0 220px;">
+      <a href="https://example.com/your-book">
+        <img class="book-cover" src="{{ '/assets/img/book-cover.jpg' | relative_url }}" alt="Cover of my book">
+      </a>
+    </div>
+    <div>
+      <p>blurb here</p>
+      <p><a href="https://finishinglinepress.com/product/splendid-catastrophe-by-angela-decker/">Get the book &rarr;</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="home-section">
+  <h2>Selected articles</h2>
+  <div class="home-row">
+    <div>
+      <a href="https://alumni.sou.edu/wp-content/uploads/sites/30/flipbook-Fall-25/?page=1">
+        <img src="{{ '/assets/img/work1.jpg' | relative_url }}" alt="Fall 2025 Flipbook">
+      </a>
+      <p><a href="https://alumni.sou.edu/wp-content/uploads/sites/30/flipbook-Fall-25/?page=1">**SOU Raider** - Fall 2025 Flipbook</a></p>
+    </div>
+    <div>
+      <a href="https://www.ijpr.org/history/2013-09-19/ghosts-of-the-goldrush>
+        <img src="{{ '/assets/img/work2.jpg' | relative_url }}" alt="Ghosts of the Goldrush">
+      </a>
+      <p><a href="https://www.ijpr.org/history/2013-09-19/ghosts-of-the-goldrush">**Jefferson Journal** - Ghosts of the Goldrush</a></p>
+    </div>
+  </div>
+  <p><a href="{{ '/works' | relative_url }}">See all works &rarr;</a></p>
+</div>
+
+<div class="home-section">
+  <h2><a href="{{ '/aboutme' | relative_url }}">More about me &rarr;</a></h2>
+</div>
